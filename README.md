@@ -1,7 +1,4 @@
 # <img src="assets/icons/code-xml-white.svg" width="28" height="28" alt="Code" /> Portfolio — Paul Van Caemerbeke
-
-**[Découvrir mon portfolio](https://paulvancaemerbeke.fr)**
-
 ## <img src="assets/icons/layers-white.svg" width="22" height="22" alt="" /> Technologies utilisées
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
