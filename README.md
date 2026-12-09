@@ -1,7 +1,5 @@
 # <img src="assets/icons/code-xml-white.svg" width="28" height="28" alt="Code" /> Portfolio — Paul Van Caemerbeke
 
-Passionné par le développement web, l'informatique et la création numérique, je présente ici mes compétences et mes projets. Actuellement à la recherche d'une opportunité professionnelle dans l'informatique.
-
 **[Découvrir mon portfolio](https://paulvancaemerbeke.fr)**
 
 ## <img src="assets/icons/layers-white.svg" width="22" height="22" alt="" /> Technologies utilisées
